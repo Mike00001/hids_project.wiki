@@ -1,5 +1,3 @@
-#  Module 1: System Health
-
 The System Health module is responsible for the continuous monitoring of core hardware resources. It ensures the server is not experiencing resource exhaustion, which could indicate a Denial of Service (DoS) attack, a memory leak, or a runaway process.
 
 ##  Monitored Metrics & Thresholds
