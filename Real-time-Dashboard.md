@@ -46,6 +46,6 @@ To integrate with the dashboard, all Bash modules must append standardized JSON 
 }
 ```
 Interface Preview
-<img width="1842" height="924" alt="image" src="https://github.com/user-attachments/assets/da3d24d6-f585-4e29-b0a5-39bfb145ffb2" />
+<img  alt="dashboard" src="https://github.com/user-attachments/assets/da3d24d6-f585-4e29-b0a5-39bfb145ffb2" />
 
-<img width="1842" height="924" alt="image" src="https://github.com/user-attachments/assets/3c07da36-b7e8-461a-b980-188a5419d078" />
+<img  alt="dashboard" src="https://github.com/user-attachments/assets/3c07da36-b7e8-461a-b980-188a5419d078" />
