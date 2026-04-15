@@ -1,8 +1,8 @@
-# 🔍 Module 1: System Health
+#  Module 1: System Health
 
 The System Health module is responsible for the continuous monitoring of core hardware resources. It ensures the server is not experiencing resource exhaustion, which could indicate a Denial of Service (DoS) attack, a memory leak, or a runaway process.
 
-## 📊 Monitored Metrics & Thresholds
+##  Monitored Metrics & Thresholds
 
 This module relies on native Linux files (`/proc/loadavg`, `/proc/meminfo`) and commands (`df`) for lightweight, real-time data gathering.
 
@@ -10,7 +10,7 @@ This module relies on native Linux files (`/proc/loadavg`, `/proc/meminfo`) and 
 * **Memory Usage:** Triggers a `WARNING` alert if RAM consumption exceeds **85%**.
 * **Disk Usage:** Triggers a `CRITICAL` alert if the root partition (`/`) consumption exceeds **90%**.
 
-## 📤 Output Format (NDJSON)
+##  Output Format (NDJSON)
 When a threshold is breached (or if the system is healthy), the module generates a single NDJSON line directly into the centralized `hids_system.log`.
 
 **Example Payload:**
