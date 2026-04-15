@@ -1,4 +1,3 @@
-# Module 3: Process and Network Audit
 
 This module serves as the primary detection engine for unauthorized network activity and suspicious process execution. It performs real-time scans of active sockets and the process tree.
 
