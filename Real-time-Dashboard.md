@@ -44,7 +44,7 @@ To integrate with the dashboard, all Bash modules must append standardized JSON 
   "message": "Modification detected in /etc/shadow",
   "status": "MODIFIED"
 }
-
+```
 Interface Preview
 <img width="1842" height="924" alt="image" src="https://github.com/user-attachments/assets/da3d24d6-f585-4e29-b0a5-39bfb145ffb2" />
 
