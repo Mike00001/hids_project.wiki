@@ -1,6 +1,6 @@
 ### 🛡️ Navigation
 * **[Home](Home)**
-* **[System Architecture](System-Architecture)**
+* **[Research Findings](research)**
 
 ### 🔍 Monitoring Modules
 * [Module 1: System Health](Module-1-System-Health)
